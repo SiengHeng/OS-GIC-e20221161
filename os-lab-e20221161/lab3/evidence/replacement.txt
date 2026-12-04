@@ -1,0 +1,9 @@
+
+=== NEW FILE AT OLD NAME ===
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-hard.txt
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-saved.txt
+19668895 lrwxrwxrwx 1 gic-keo-siengheng gic-keo-siengheng  9 Dec  4 21:08 river-soft.txt -> river.txt
+19668898 -rw-rw-r-- 1 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 21:09 river.txt
+new: version 379
+hard: version 377
+soft: version 379

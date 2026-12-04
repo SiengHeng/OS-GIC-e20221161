@@ -1,0 +1,26 @@
+
+=== BEFORE RENAME ===
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-hard.txt
+19668895 lrwxrwxrwx 1 gic-keo-siengheng gic-keo-siengheng  9 Dec  4 21:08 river-soft.txt -> river.txt
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river.txt
+hard: version 377
+soft: version 377
+stored target: river.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-hard.txt
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-saved.txt
+19668895 lrwxrwxrwx 1 gic-keo-siengheng gic-keo-siengheng  9 Dec  4 21:08 river-soft.txt -> river.txt
+hard: version 377
+stored target: river.txt
+soft: cat: river-soft.txt: No such file or directory
+
+=== AFTER REPAIR ===
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-hard.txt
+19668831 -rw-rw-r-- 2 gic-keo-siengheng gic-keo-siengheng 12 Dec  4 20:55 river-saved.txt
+19668895 lrwxrwxrwx 1 gic-keo-siengheng gic-keo-siengheng 15 Dec  4 21:10 river-soft.txt -> river-saved.txt
+stored target: river-saved.txt
+hard: version 377
+soft: version 377
+
+Decision: I used a relative path because it works from the folder containing the link. An absolute path may break if I move the whole folder.
