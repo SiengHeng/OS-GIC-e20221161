@@ -1,0 +1,16 @@
+
+Commands:
+cd incoming
+mv -- "$file1" ../reports/
+cd ..
+mv -- "$OSLAB_WORKSPACE/lab2/incoming/$file2" "$OSLAB_WORKSPACE/lab2/reports/"
+cp -- "reports/$file1" "reports/$file2" "TechCorp/$owner/"
+cp -- "reports/$file1" "TechCorp/$owner/archive/first-original.txt"
+cd "TechCorp/$reader"
+cat "../Legal/$file1"
+cat "$OSLAB_WORKSPACE/lab2/TechCorp/$owner/$file1"
+
+Decision: I chose relative paths because they are shorter and easier to use when I know my current folder. Absolute paths are better when I want to access files from any location.
+
+Error: cat: 'reports/audit notes.txt': No such file or directory
+Fix: ../../reports/audit notes.txt
