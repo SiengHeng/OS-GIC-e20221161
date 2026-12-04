@@ -1,0 +1,6 @@
+    PID TTY          TIME CMD
+  88111 pts/0    00:00:00 bash
+  89108 pts/0    00:00:00 sleep
+  89140 pts/0    00:00:00 sleep
+  89151 pts/0    00:00:00 sleep
+  89175 pts/0    00:00:00 ps

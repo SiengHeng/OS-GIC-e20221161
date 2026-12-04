@@ -1,0 +1,11 @@
+/home/gic-keo-siengheng/oslab-work/lab1/task2_files
+This is file candle
+This is file forest
+candle.txt
+candle_copy.txt
+forest.txt
+candle.txt
+candle_copy.txt
+forest_renamed.txt
+candle.txt
+forest_renamed.txt
